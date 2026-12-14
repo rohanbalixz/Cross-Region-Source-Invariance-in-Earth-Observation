@@ -38,9 +38,10 @@ This repository contains everything needed to reproduce the analysis: the
 acquisition and preprocessing pipeline, the training/evaluation code, every
 result receipt (`results/metrics/`), and the figure-generation scripts.
 
-> **Status.** The accompanying manuscript is under review and is **not** included
-> here. The figures and numerical receipts are released so the results can be
-> inspected and reproduced.
+> **Status.** Ongoing work, not yet peer-reviewed. No manuscript is included
+> here. The figures and numerical receipts are released so
+> the results can be inspected and reproduced. A short summary is on the
+> [research page](https://rohanbalixz.github.io/rohan-bali-portfolio/research/#ongoing).
 
 ---
 
